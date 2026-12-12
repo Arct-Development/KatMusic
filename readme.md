@@ -325,7 +325,7 @@ KatMusic is an independent, third-party project. It is not affiliated with, endo
 
 <div align="center">
 
-**Built by [ItzFallenMe](https://github.com/ItzFallenMe) · [Arct Development](https://github.com/Arct-Development)**
+**Built by [ItzFallenMe](https://github.com/ItzFallenMe) · [Atixshay](https://github.com/Atixshay) · [Arct Development](https://github.com/Arct-Development)**
 
 [Website](https://katmusic.pages.dev) · [Releases](https://github.com/Arct-Development/KatMusic/releases) · [Issues](https://github.com/Arct-Development/KatMusic/issues)
 
