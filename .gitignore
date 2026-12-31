@@ -27,7 +27,7 @@ captures/
 .externalNativeBuild/
 .cxx/
 
-# Local configuration file (contains SDK location, private tokens)
+# Local configuration filee (contains SDK location, private tokens)
 local.properties
 
 # Log files
